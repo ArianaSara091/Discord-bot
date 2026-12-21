@@ -1,0 +1,17 @@
+{
+  "id": "ariana.bug-hunter-badge",
+  "name": "Bug Hunter Badge",
+  "description": "Adds a local cosmetic Bug Hunter badge to your own Discord profile.",
+  "authors": [
+    {
+      "name": "ArianaSara091",
+      "id": "189231999960088576"
+    }
+  ],
+  "version": "1.0.0",
+  "unbound": {
+    "min": "1.0.0"
+  },
+  "icon": "BugIcon",
+  "main": "index.tsx"
+}
