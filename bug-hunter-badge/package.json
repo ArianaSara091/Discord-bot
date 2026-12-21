@@ -3,12 +3,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "ubd build"
+    "build": "rollup -c"
   },
   "devDependencies": {
+    "@types/bun": "latest",
+    "@types/react": "^19.2.7",
     "@unbound-app/api": "latest",
     "@unbound-app/cli": "latest",
-    "@types/react": "latest",
-    "react-native": "latest"
+    "react-native": "^0.86.0",
+    "rollup": "^4.68.7"
   }
 }
