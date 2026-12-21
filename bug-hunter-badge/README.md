@@ -12,3 +12,5 @@ bun run build
 ```
 
 The generated `dist/` output is required for installation through Unbound's manifest URL flow.
+
+Build workflow retriggered for diagnostics.
